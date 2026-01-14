@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import "tailwindcss";
+
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background-color: #F3F4F6;
+  --foreground-color: #212529;
+}
+
+.dark {
+  --background-color: #111827;
+  --foreground-color: #E5E7EB;
+}
+
+.container {
+  margin: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@theme {
+  --font-Inter: "Inter", sans-serif;
+  --font-Poppins: "Poppins", sans-serif;
+  --font-Source-Code-Pro: "Source Code Pro", sans-serif;
+  --color-pink: #ff87dc;
+  --color-grey: #EAEDF4;
+
+  --color-project: #ff87dc;
+
+  --hero-btn-shadow: 2px 2px 0px #07bccc,
+    3px 3px 0px #e601c0,
+    4px 4px 0px #e9019a,
+    5px 5px 0px #f40468,
+    9px 9px 10px #482896;
+
+  --contact-btn-shadow: inset 0 100px 0 0 #dd648a,
+      inset 0 -100px 0 0 #dd648a;
+
+  --animate-flip: flip 5s linear infinite;
+  @keyframes flip {
+    0% {margin-top:-270px;}
+    5% {margin-top:-180px;}
+    33% {margin-top:-180px;}
+    38% {margin-top:-90px;}
+    66% {margin-top:-90px;}
+    71% {margin-top:0px;}
+    99.99% {margin-top:0px;}
+    100% {margin-top:-270px;}
+  }
+
+  --animate-scroll: scroll 35s linear infinite;
+  @keyframes scroll {
+    0% {
+        /* Start with the second set of images positioned to the left */
+        transform: translateX(-50%);
+    }
+    100% {
+        /* End with the first set of images having moved fully to the right */
+        transform: translateX(0%);
+    }
+  }
+
+  --header-menu-gradient: linear-gradient(
+    to right,
+    #54b3d6,
+    #54b3d6 50%,
+    #000 50%
+  )
+
+  --stroke-width-mobile: 4px;
+  --stroke-color-mobile: #000;
+  --stroke-width: 6px;
+  --stroke-color: #000;
+  --text-shadow-mobile: -1px 0.5px black, -2px 1px black, -3px 1.5px black, -4px 2px black, -5px 2.5px black, -1px 1px black, -2px 2px black, -3px 3px black, -4px 4px black, -5px 5px black;
+  --text-shadow: -1px 0.5px black, -2px 1px black, -3px 1.5px black, -4px 2px black, -5px 2.5px black, -6px 3px black, -7px 3.5px black, -8px 4px black, -1px 1px black, -2px 2px black, -3px 3px black, -4px 4px black, -5px 5px black, -6px 6px black, -7px 7px black, -8px 8px black;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+/* * {
+  cursor: none;
+} */
+
+.dot {
+  position: absolute;
+  left:50%;
+  top:50%;
+  transform: translate(-50%, -50%) scale(0);
+  border-radius: 50%;
+  background-color:#fae1ee;
+  width: 200vmax;
+  height: 200vmax;
+  z-index: -1;
+}
